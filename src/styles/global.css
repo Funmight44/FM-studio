@@ -33,6 +33,7 @@ html {
 body {
   margin: 0;
   min-width: 320px;
+  padding-top: 82px;
 }
 
 a {
@@ -74,7 +75,10 @@ select:focus-visible {
   justify-content: space-between;
   border-bottom: 1px solid var(--line);
   background: var(--color-secondary-bg);
-  position: relative;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
   z-index: 5;
 }
 

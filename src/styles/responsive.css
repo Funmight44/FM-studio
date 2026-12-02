@@ -1,4 +1,7 @@
 @media (max-width: 800px) {
+  body {
+    padding-top: 72px;
+  }
   .header {
     height: 72px;
     padding: 0 6%;
