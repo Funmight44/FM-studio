@@ -11,7 +11,7 @@ export default function Footer() {
       <a href="mailto:hello@fm.studio">
         hello@fm.studio <ArrowUpRight size={14} />
       </a>
-      <span>© 2025 FM STUDIO</span>
+      <span>copyright @ 2026 Funmight</span>
     </footer>
   )
 }
